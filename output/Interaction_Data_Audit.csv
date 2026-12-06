@@ -1,0 +1,10 @@
+file,activity,window,rows,proxy_valid,proxy_excluded,displacement_valid,displacement_excluded,unique_birds,unique_aircraft_record_ids,complete_id_rows,unique_bird_aircraft_pairs,pair_recurrences,source_exact_duplicate_rows,first_measurement_utc,last_measurement_utc,source
+Civil_96s.csv,Civil,96s,900,900,0,900,0,37,396,900,900,0,0,2017-05-09 08:12:45,2018-09-16 09:10:39,https://doi.org/10.5061/dryad.wh70rxwkd
+Civil_10m.csv,Civil,10m,18193,18193,0,18193,0,69,2615,18193,18193,0,0,2017-05-02 12:51:25,2019-03-31 13:27:26,https://doi.org/10.5061/dryad.wh70rxwkd
+Jet_10m.csv,Jet,10m,5909,5909,0,5909,0,69,490,5909,4694,1215,0,2017-04-06 18:32:43,2019-03-27 13:58:02,https://doi.org/10.5061/dryad.wh70rxwkd
+Jet_1h.csv,Jet,1h,2516,2516,0,2516,0,65,321,2516,2510,6,0,2017-04-10 09:20:22,2019-03-27 13:18:49,https://doi.org/10.5061/dryad.wh70rxwkd
+BombingJet_10m.csv,BombingJet,10m,165,165,0,165,0,28,21,165,165,0,0,2017-10-02 12:04:00,2018-09-26 11:49:24,https://doi.org/10.5061/dryad.wh70rxwkd
+BombingJet_1h.csv,BombingJet,1h,85,85,0,85,0,26,13,85,85,0,0,2017-10-03 08:41:35,2018-09-26 11:45:54,https://doi.org/10.5061/dryad.wh70rxwkd
+Helicopter_1h.csv,Helicopter,1h,592,592,0,592,0,60,78,592,592,0,0,2017-04-11 18:16:45,2019-03-26 18:21:57,https://doi.org/10.5061/dryad.wh70rxwkd
+Transport_10m.csv,Transport,10m,129,129,0,129,0,51,9,129,117,12,0,2017-08-09 11:59:23,2019-03-19 14:41:17,https://doi.org/10.5061/dryad.wh70rxwkd
+Transport_1h.csv,Transport,1h,76,76,0,76,0,43,7,76,76,0,0,2017-08-09 11:55:41,2018-08-04 12:08:41,https://doi.org/10.5061/dryad.wh70rxwkd

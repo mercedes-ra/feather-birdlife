@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FEATHER · Confirmed bird strikes in India</title>
+<link rel="icon" type="image/png" sizes="128x128" href="assets/feather-favicon.png">
+<link rel="stylesheet" href="explorer.css">
+<link rel="stylesheet" href="india.css">
+<script defer src="assets/india-evidence.js"></script>
+<script defer src="india.js"></script>
+</head>
+<body class="india">
+<header>
+  <div class="brand">
+    <img src="assets/feather-favicon.png" alt="" width="64" height="64">
+    <div><p class="eyebrow">GREEN CLUB · THE AMERICAN COLLEGE, MADURAI</p><h1>FEATHER</h1></div>
+  </div>
+  <a href="output/India_Strike_Methods.md">Methods and sources</a>
+</header>
+<nav class="evidence-nav" aria-label="Evidence views"><a href="index.html">About FEATHER</a><a href="feather.html">Tamil Nadu workspace</a><a href="wadden.html">Wadden Sea · Bird disturbance</a><a href="india.html" aria-current="page">India · Confirmed bird strikes</a></nav>
+<main>
+  <section class="intro"><h2>Confirmed bird strikes in India</h2><p>National reporting and ten major airports. Airport comparisons account for aircraft movements where verified AAI data are available.</p></section>
+  <section class="national" aria-labelledby="national-title">
+    <div><h3 id="national-title">National reports</h3><p>Full calendar years · All India</p>
+      <label class="national-measure">Measure <select id="national-measure"><option value="count">Confirmed reports</option><option value="rate">Reports per 10,000 AAI movements</option></select></label>
+      <p id="national-change" aria-live="polite"></p>
+    </div>
+    <ul id="national-bars" aria-label="Confirmed reports by year"></ul>
+  </section>
+  <details class="national-source">
+    <summary>National aircraft movements and reporting rates</summary>
+    <div class="table-scroll"><table>
+      <caption>Calendar-year totals reconstructed from Airports Authority of India Annexure II-C</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col">Confirmed reports</th><th scope="col">AAI movements</th><th scope="col">Reports per 10,000 movements</th></tr></thead>
+      <tbody id="national-rows"></tbody>
+    </table></div>
+    <p class="caution">AAI domestic and international movements provide an exposure proxy. Reporting coverage can change.</p>
+  </details>
+  <section aria-labelledby="airport-title">
+    <h3 id="airport-title">Airport comparison</h3>
+    <div class="controls">
+      <label>Airport<select id="airport"></select></label>
+      <label>Measure<select id="measure"><option value="rate">Reports per 10,000 AAI movements</option><option value="count">Confirmed reports</option></select></label>
+      <label class="toggle"><input type="checkbox" id="partial"> Show Jan–Jun 2025</label>
+    </div>
+    <p id="comparison" aria-live="polite"></p>
+    <div class="table-scroll">
+    <table>
+      <caption id="airport-caption">Airport-period records and denominators</caption>
+      <thead><tr><th scope="col">Period</th><th scope="col">Confirmed reports</th><th scope="col">AAI movements</th><th scope="col">Reports per 10,000 movements</th></tr></thead>
+      <tbody id="airport-rows"></tbody>
+    </table>
+    </div>
+    <p class="caution">Reported rates are descriptive. AAI movements are domestic plus international counts. Scope, detection and reporting may differ. “—” marks an unverified denominator. The 2025 airport figures cover January to June only.</p>
+  </section>
+  <section class="context" aria-labelledby="context-title">
+    <h3 id="context-title">What a local study would observe</h3>
+    <p>Ashiq and colleagues surveyed seven Indian civil airfields and recorded 137 bird species. Their point-count study considered bird activity, body mass and behaviour. To study a specific airport, pair standardized local bird observations with time-matched aircraft movements and strike reports.</p>
+    <p><a id="field-source">Indian airfield ecology study</a> · <a id="airport-source">Ministry airport counts</a> · <a id="national-source">Ministry national counts</a> · <a id="aai-source">AAI movement archive</a></p>
+  </section>
+</main>
+</body>
+</html>

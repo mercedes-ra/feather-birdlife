@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FEATHER · Wadden Sea evidence explorer</title>
+<link rel="icon" type="image/png" sizes="128x128" href="assets/feather-favicon.png">
+<link rel="stylesheet" href="explorer.css">
+<script defer src="assets/evidence.js"></script>
+<script defer src="explorer.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="assets/feather-favicon.png" alt="" width="64" height="64">
+    <div><p class="eyebrow">GREEN CLUB · THE AMERICAN COLLEGE, MADURAI</p><h1>FEATHER</h1></div>
+  </div>
+  <button id="readiness">Data readiness</button>
+</header>
+<nav class="evidence-nav" aria-label="Evidence views"><a href="index.html">About FEATHER</a><a href="feather.html">Tamil Nadu workspace</a><a href="wadden.html" aria-current="page">Wadden Sea · Bird disturbance</a><a href="india.html">India · Confirmed bird strikes</a></nav>
+<main>
+  <section class="intro"><h2>Wadden Sea evidence explorer</h2><p>Aircraft disturbance and Eurasian oystercatchers · 2017–2019</p></section>
+  <div class="controls">
+    <label>Metric<select id="metric"><option value="dee">Additional daily energy expenditure</option><option value="flag">Flight response proxy</option><option value="delta">Additional displacement</option></select></label>
+    <label>Aircraft activity<select id="activity"></select></label>
+    <label id="window-label">Measurement window<select id="window"></select></label>
+  </div>
+  <div class="layout">
+    <section class="plot" aria-label="Evidence visualization">
+      <canvas id="plot" width="1100" height="620" aria-label="Interactive map or distance-binned response chart"></canvas>
+      <div id="legend"></div>
+    </section>
+    <aside aria-live="polite">
+      <p id="kind" class="eyebrow"></p><h3 id="detail-title"></h3>
+      <p id="value"></p><p id="detail"></p><dl id="meta"></dl>
+      <button id="peak">Inspect highest cell</button>
+      <p class="source">van der Kolk et al. (2020)<br><a href="https://doi.org/10.1111/1365-2664.13742">Original study</a> · <a href="https://doi.org/10.5061/dryad.wh70rxwkd">Dryad data</a></p>
+    </aside>
+  </div>
+</main>
+<dialog id="readiness-panel">
+  <form method="dialog"><button aria-label="Close data readiness">Close</button></form>
+  <p class="eyebrow">PROPOSED ASIA-PACIFIC PILOT</p><h2>Data readiness</h2>
+  <ol><li>Define the site, season, species and operational question.</li><li>Obtain time-stamped bird observations, habitat and tide information.</li><li>Align local aircraft event timing, distance and altitude with observations.</li><li>Agree on data permissions and a review protocol with ecology and aviation partners.</li><li>Evaluate local responses with repeated birds and aircraft events accounted for.</li></ol>
+  <p>The Dutch data support this research demonstration. A local deployment and ecological validation remain future work.</p>
+</dialog>
+</body>
+</html>
