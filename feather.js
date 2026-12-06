@@ -345,7 +345,7 @@ function storeLog() {
 
 function renderTrack(site) {
   const local = recordsFor(site.code);
-  byId('track-airport').textContent = `${site.name} · ${site.code} · Green Club point counts`;
+  byId('track-airport').textContent = `${site.name} · ${site.code} · Green Management Programme point counts`;
   byId('storage-notice').textContent = storageAvailable
     ? 'Local browser storage. Export a backup to share or preserve the log.'
     : 'Browser storage is unavailable. Entries will last only for this session. Export a backup before closing the page.';
@@ -392,7 +392,7 @@ function briefBody(site) {
   ];
   return `<p class="context-label">FEATHER · ${scope} · ${date}</p>
   <h2>${site.name} airport monitoring brief</h2>
-  <p>Green Club · The American College, Madurai · ${site.code}</p>
+  <p>Green Management Programme · The American College, Madurai · ${site.code}</p>
   <h3>Published airport evidence</h3>
   <div class="table-wrap"><table>${evidenceTable(rows, 'Published airport evidence by year')}</table></div>
   <p class="caption">${paired

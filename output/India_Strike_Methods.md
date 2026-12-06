@@ -4,7 +4,7 @@
 
 Birds and Air Traffic gives ecologists and airport teams two traceable views for designing a local study. The Wadden Sea view shows how birds respond to overflights using published tracking records and modelled energetic costs. The India view compares confirmed bird-strike reports and shows the aircraft-movement denominator wherever it was verified. The two views retain their locations, timescales, sources and units.
 
-The contribution is the working Green Club demonstrator and its study design. It packages two distinct outcomes for review in one place and reproduces the India movement-adjusted comparisons from official tables. The current data do not link Dutch disturbance to Indian strike counts. The prototype does not estimate operational risk in real time or validate the approach at an Indian airport.
+The contribution is the working Green Management Programme demonstrator and its study design. It packages two distinct outcomes for review in one place and reproduces the India movement-adjusted comparisons from official tables. The current data do not link Dutch disturbance to Indian strike counts. The prototype does not estimate operational risk in real time or validate the approach at an Indian airport.
 
 ## Study question and evidence
 
@@ -46,7 +46,7 @@ AAI movements are a traffic exposure proxy. The available Ministry aggregate giv
 | [Blackwell et al., *Avian responses to aircraft in an airport environment*](https://doi.org/10.1002/jwmg.21650) | Documents airport bird responses to aircraft and connects those responses to the safety question. |
 | [Nilsson et al., *Bird strikes at commercial airports explained by citizen science and weather radar data*](https://doi.org/10.1111/1365-2664.13971) | Prior research relates ecological and aeronautical records. The idea of applying ecological observations to strike safety is established. |
 
-Suggested wording for AICAP: **“A Green Club prototype that places published shorebird disturbance and movement-adjusted Indian strike reporting in one traceable workflow for designing a joint aviation-safety and conservation pilot.”**
+Suggested wording for AICAP: **“A Green Management Programme prototype that places published shorebird disturbance and movement-adjusted Indian strike reporting in one traceable workflow for designing a joint aviation-safety and conservation pilot.”**
 
 ## Next data sources and research direction
 

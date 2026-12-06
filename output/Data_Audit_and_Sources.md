@@ -32,4 +32,4 @@ The [raster audit](Raster_Data_Audit.csv) checks unique cell centres, 200 m spac
 
 ## Contribution and scope
 
-The Green Club demonstrator adds interactive inspection of the deposited model output, reproducible descriptive views of the open interaction tables and a checklist for designing a future local pilot. The original research team collected the tracking data, fitted the response models and generated the energy surfaces. No Indian or Asia-Pacific airport has been assessed in this project.
+The Green Management Programme demonstrator adds interactive inspection of the deposited model output, reproducible descriptive views of the open interaction tables and a checklist for designing a future local pilot. The original research team collected the tracking data, fitted the response models and generated the energy surfaces. No Indian or Asia-Pacific airport has been assessed in this project.

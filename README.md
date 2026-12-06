@@ -1,7 +1,7 @@
 # FEATHER
 
 **Flight Exposure Assessment and Tracking for Habitat and Ecological Resilience**  
-Green Club · The American College, Madurai
+Green Management Programme · The American College, Madurai
 
 FEATHER is a functional research prototype for airport wildlife teams, ecologists and university field teams. It connects published aviation evidence to local monitoring design. The initial workspace covers six Tamil Nadu airports. The earlier India and Wadden Sea explorers provide broader context and can still be opened directly.
 
@@ -63,6 +63,6 @@ The earlier evidence bundle can be rebuilt with `prepare_india.py` from the AAI 
 
 ## Proposed Madurai pilot
 
-The initial question is whether the Green Club can collect consistent point-count observations that would be usable in a future matched study. M. Rajesh’s bird-walk and conservation experience can inform species identification, site selection and volunteer training. A small feasibility run could cover three to five approved locations. Repeat a fixed observation duration and a comparable set of time bands. Retain zero-detection visits and flag unidentified species. Log aircraft as observed, none observed or unrecorded. The units in Track are observation rows. Group rows from one visit by airport, site, date and start time before summarising survey effort.
+The initial question is whether the Green Management Programme can collect consistent point-count observations that would be usable in a future matched study. M. Rajesh’s bird-walk and conservation experience can inform species identification, site selection and volunteer training. A small feasibility run could cover three to five approved locations. Repeat a fixed observation duration and a comparable set of time bands. Retain zero-detection visits and flag unidentified species. Log aircraft as observed, none observed or unrecorded. The units in Track are observation rows. Group rows from one visit by airport, site, date and start time before summarising survey effort.
 
-Check form completion, agreement on species and counts for paired observers if available, agreement between exported and captured records, and time needed to create a monitoring brief. Report these as feasibility measures. A local exposure or disturbance study would additionally need time-matched aircraft events, agreed exposure measures, control observations and a design that accounts for repeated sites, birds or events as appropriate. A strike reporting study would also need comparable incident records and movement denominators. The Green Club prototype has no field-tested outcome, airport deployment or commercial traction to report.
+Check form completion, agreement on species and counts for paired observers if available, agreement between exported and captured records, and time needed to create a monitoring brief. Report these as feasibility measures. A local exposure or disturbance study would additionally need time-matched aircraft events, agreed exposure measures, control observations and a design that accounts for repeated sites, birds or events as appropriate. A strike reporting study would also need comparable incident records and movement denominators. The Green Management Programme prototype has no field-tested outcome, airport deployment or commercial traction to report.
