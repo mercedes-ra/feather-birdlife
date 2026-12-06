@@ -1,314 +1,314 @@
 1
-00:00:00,215 --> 00:00:03,129
+00:00:00,215 --> 00:00:02,962
 Every year, more aircraft
 take to the skies.
 
 2
-00:00:03,789 --> 00:00:06,193
+00:00:03,622 --> 00:00:06,026
 Global scheduled flight
 departures have risen
 
 3
-00:00:06,215 --> 00:00:09,968
+00:00:06,049 --> 00:00:09,668
 from 37 million to over 38
 million in just one year.
 
 4
-00:00:10,442 --> 00:00:13,128
+00:00:10,142 --> 00:00:12,695
 In India alone, annual aircraft movements
 
 5
-00:00:13,150 --> 00:00:14,883
+00:00:12,717 --> 00:00:14,450
 have reached nearly 2.9 million.
 
 6
-00:00:15,325 --> 00:00:18,627
+00:00:14,892 --> 00:00:17,860
 What does this growing air traffic mean
 
 7
-00:00:18,649 --> 00:00:22,865
+00:00:17,882 --> 00:00:22,032
 for the birds that feed, rest
 and migrate around our airports?
 
 8
-00:00:23,370 --> 00:00:25,833
+00:00:22,537 --> 00:00:24,700
 I am Dr. Rajesh, coordinator of
 
 9
-00:00:25,855 --> 00:00:27,516
+00:00:24,722 --> 00:00:26,383
 the Green Management Programme
 
 10
-00:00:27,814 --> 00:00:30,397
+00:00:26,681 --> 00:00:29,264
 at The American College, Madurai, India.
 
 11
-00:00:31,367 --> 00:00:34,835
+00:00:30,034 --> 00:00:33,167
 Together with our students
 and local birdwatchers,
 
 12
-00:00:34,850 --> 00:00:36,364
+00:00:33,167 --> 00:00:34,664
 we developed FEATHER.
 
 13
-00:00:36,574 --> 00:00:39,559
+00:00:34,874 --> 00:00:37,859
 The name stands for
 Flight Exposure Assessment
 
 14
-00:00:39,574 --> 00:00:44,304
+00:00:37,874 --> 00:00:41,870
 and Tracking for Habitat
 and Ecological Resilience.
 
 15
-00:00:44,878 --> 00:00:48,762
+00:00:42,444 --> 00:00:45,762
 FEATHER brings these observations together
 
 16
-00:00:48,784 --> 00:00:53,372
+00:00:45,784 --> 00:00:50,139
 to help us understand where, when and
 how aviation interacts with birdlife.
 
 17
-00:00:53,821 --> 00:00:57,476
+00:00:50,588 --> 00:00:53,743
 Let’s look at how researchers measured
 
 18
-00:00:57,565 --> 00:01:02,288
+00:00:53,831 --> 00:00:57,788
 what happens when aircraft fly near birds.
 
 19
-00:01:02,984 --> 00:01:07,566
+00:00:58,950 --> 00:01:03,533
 In the Dutch Wadden Sea, researchers
 matched aircraft activity to bird movements.
 
 20
-00:01:08,168 --> 00:01:12,202
+00:01:04,134 --> 00:01:08,169
 They estimated how much extra energy a
 bird might expend after a disturbance.
 
 21
-00:01:13,711 --> 00:01:16,143
+00:01:09,677 --> 00:01:12,110
 An overflight can interrupt
 feeding or resting.
 
 22
-00:01:16,744 --> 00:01:20,389
+00:01:12,711 --> 00:01:16,355
 If a bird takes flight or moves
 away, it can use extra energy.
 
 23
-00:01:21,756 --> 00:01:24,631
+00:01:17,723 --> 00:01:20,598
 More flights can mean more
 opportunities for disturbance.
 
 24
-00:01:25,232 --> 00:01:28,392
+00:01:21,199 --> 00:01:24,359
 The effect depends on which
 aircraft fly, where and when.
 
 25
-00:01:28,996 --> 00:01:31,924
+00:01:24,963 --> 00:01:27,890
 This map shows modelled extra
 energy in the Dutch study.
 
 26
-00:01:32,477 --> 00:01:34,741
+00:01:28,444 --> 00:01:30,708
 Start in Chennai with
 the confirmed reports.
 
 27
-00:01:35,329 --> 00:01:38,817
+00:01:31,295 --> 00:01:34,784
 The Ministry’s records show forty-two
 in twenty twenty-three and forty-three
 
 28
-00:01:38,852 --> 00:01:40,168
+00:01:34,819 --> 00:01:36,135
 in twenty twenty-four.
 
 29
-00:01:40,758 --> 00:01:44,463
+00:01:36,725 --> 00:01:40,430
 To see how much the frequency of reporting
 changed, we also need to account for
 
 30
-00:01:44,498 --> 00:01:46,226
+00:01:40,465 --> 00:01:42,193
 the number of aircraft movements.
 
 31
-00:01:49,081 --> 00:01:51,478
+00:01:45,047 --> 00:01:47,445
 Switch to reports per
 ten thousand movements.
 
 32
-00:01:52,073 --> 00:01:54,920
+00:01:48,040 --> 00:01:50,886
 The rate goes from two point eight
 eight to two point eight three.
 
 33
-00:01:55,517 --> 00:01:58,645
+00:01:51,484 --> 00:01:54,612
 The count edged up, while the
 rate edged down as traffic grew.
 
 34
-00:01:59,243 --> 00:02:01,494
+00:01:55,210 --> 00:01:57,461
 This is a comparison of reported strikes.
 
 35
-00:02:02,082 --> 00:02:04,855
+00:01:58,049 --> 00:02:00,822
 It can’t tell us how the
 local bird population changed.
 
 36
-00:02:06,783 --> 00:02:08,159
+00:02:02,750 --> 00:02:04,125
 Now choose Madurai.
 
 37
-00:02:08,749 --> 00:02:11,997
+00:02:04,715 --> 00:02:07,963
 Aircraft movements increased from twelve
 thousand seven hundred and thirty-nine
 
 38
-00:02:12,032 --> 00:02:15,660
+00:02:07,999 --> 00:02:11,627
 in twenty twenty-four to fourteen thousand
 and eighty-eight in twenty twenty-five.
 
 39
-00:02:16,263 --> 00:02:19,890
+00:02:12,230 --> 00:02:15,857
 The strike records we used don’t include
 a comparable count for Madurai, so a
 
 40
-00:02:19,926 --> 00:02:21,596
+00:02:15,892 --> 00:02:17,563
 reporting rate is unavailable.
 
 41
-00:02:23,366 --> 00:02:27,627
+00:02:19,333 --> 00:02:23,594
 To study impacts on birds, match repeated
 field surveys with aircraft pass times
 
 42
-00:02:27,642 --> 00:02:32,196
+00:02:23,609 --> 00:02:28,163
 and heights. Look for changes in
 feeding, resting, or behaviour that
 
 43
-00:02:32,211 --> 00:02:34,590
+00:02:28,178 --> 00:02:30,556
 repeat across comparable sites and times.
 
 44
-00:02:35,230 --> 00:02:37,863
+00:02:31,197 --> 00:02:33,829
 Use time-matched strike
 records to study collisions.
 
 45
-00:02:38,915 --> 00:02:42,225
+00:02:34,882 --> 00:02:38,191
 Open the Madurai monitoring
 brief, then choose Download.
 
 46
-00:02:42,823 --> 00:02:45,052
+00:02:38,789 --> 00:02:41,019
 The file you see was generated by FEATHER.
 
 47
-00:02:45,653 --> 00:02:49,665
+00:02:41,619 --> 00:02:45,631
 It lists the available evidence,
 the gaps and practical next steps.
 
 48
-00:02:50,263 --> 00:02:52,803
+00:02:46,230 --> 00:02:48,770
 The Green Management Programme can use it
 to plan what to collect
 
 49
-00:02:52,813 --> 00:02:54,446
+00:02:48,780 --> 00:02:50,413
 with airport teams and ecologists.
 
 50
-00:02:54,918 --> 00:02:57,223
+00:02:50,885 --> 00:02:53,190
 Campus birdwatching through
 the Green Management Programme
 
 51
-00:02:57,234 --> 00:02:59,142
+00:02:53,201 --> 00:02:55,109
 gives us a starting point for the pilot.
 
 52
-00:03:00,352 --> 00:03:04,084
+00:02:56,319 --> 00:03:00,051
 This Dinamalar report shows earlier
 bird-count work in Madurai, where students
 
 53
-00:03:04,120 --> 00:03:06,455
+00:03:00,087 --> 00:03:02,422
 went out to observe and identify birds.
 
 54
-00:03:07,575 --> 00:03:10,299
+00:03:03,542 --> 00:03:06,265
 Students also put up nest boxes on campus.
 
 55
-00:03:12,108 --> 00:03:15,143
+00:03:08,075 --> 00:03:11,110
 Radio City recognised his
 work in bird conservation.
 
 56
-00:03:17,005 --> 00:03:20,108
+00:03:12,972 --> 00:03:16,074
 That experience helps shape what
 a team can measure in the field.
 
 57
-00:03:21,498 --> 00:03:22,937
+00:03:17,464 --> 00:03:18,903
 Here’s a demonstration.
 
 58
-00:03:23,563 --> 00:03:28,308
+00:03:19,530 --> 00:03:24,275
 Record the survey time and effort, the
 birds you saw, and, if known, the aircraft
 
 59
-00:03:28,323 --> 00:03:29,928
+00:03:24,290 --> 00:03:25,895
 pass time and height above ground.
 
 60
-00:03:30,432 --> 00:03:33,301
+00:03:26,399 --> 00:03:29,268
 Save the observation,
 then export it for review.
 
 61
-00:03:34,842 --> 00:03:37,240
+00:03:30,142 --> 00:03:32,433
 Madurai is where we propose to begin,
 
 62
-00:03:37,262 --> 00:03:42,388
+00:03:32,433 --> 00:03:37,555
 but our vision extends far beyond
 one airport, one city or one country.
 
 63
-00:03:42,410 --> 00:03:46,870
+00:03:37,577 --> 00:03:41,270
 We invite airports, researchers
 and conservationists
 
 64
-00:03:46,892 --> 00:03:50,530
+00:03:41,292 --> 00:03:44,730
 and citizen scientists to
 join us in this journey.
 
 65
-00:03:51,284 --> 00:03:54,882
+00:03:45,484 --> 00:03:48,782
 Because the future of aviation
 should not be measured
 
 66
-00:03:54,903 --> 00:03:58,427
+00:03:48,803 --> 00:03:52,067
 only by how far or how fast we fly,
 
 67
-00:03:58,448 --> 00:04:02,049
+00:03:52,067 --> 00:03:55,516
 but also by how responsibly
 we share the skies.
 
 68
-00:04:02,430 --> 00:04:03,058
+00:03:55,896 --> 00:03:56,525
 Thank you.
 
